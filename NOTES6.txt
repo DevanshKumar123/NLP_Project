@@ -1,0 +1,69 @@
+ARTIFICIAL NEURAL NETWORK :-
+    activation function works as a filter which o/p to be predicted
+
+    TYPES OF ACTIVATION FUNCTION :-
+        1. RELU --> 0 to 1, works on hidden layer
+        2. Sigmoid --> yes or no, works on o/p
+        3. tanh --> -1 to 1, works on hidden layer
+        4. softmax --> for multi CLASSIFIER, works on o/p
+        5. leaky relu --> near to 0 values, works on hidden layer
+
+    consist of hidden layer act as a brain or neural network interconnected to each other
+    we appply weights to the edges between i/p layer and o/p layer
+    works on numerical and tabular data
+    it doesnt have any word order or not understand the word context
+    each i/p is treated as independent entity in this mechanism
+    it cannot process sequential data
+    hidden layer doesnot have any memory
+    it does only execution part
+    because of these drawbacks we introduced RNN
+
+RECURRENT NEURAL NETWORK :-
+    we have a memory
+    hidden layer has memory for short period of time
+    it also understands textual data
+    understands context of the words and have the word order
+    it can predict the required o/p by recalling the memory of the previous data
+    understand the sequential data
+    there are multiple hidden layers connected
+    weight will be updated again and again until we get the minimized loss funcn using weight upgradation and backward propagation
+    hidden layer will process the i/p and the o/p becomes the i/p for the next hidden layers
+    bias is adden in each of the hidden layer Steps
+    uses chain rule of deriavtive
+
+       |   |   |
+    ---O---O---O---
+       |   |   |
+
+    Applications --> 
+        lang translation
+        speech recognition
+        sentiment analysis
+        time-series forecasting
+        text-prediction
+    
+LONG SHORT TERM MEMORY(LSTM) :-
+    rnn suffers from vanishing gradient problem
+    rnn cannot learn long-term dependencies due to short memory
+    rnn fails when imp info is far back in the sequence
+
+    LSTM is a special type of rnn cabable of learning long-term dependencies by using gates to control information FLOW
+    uses 3 gates --> i/p gate, forget gate, o/p gate
+    maintains a cell state(C) --> main memory
+    candidate memory --> short term memory for memorizing small calculations for a time
+    hidden state store short term o/p
+    vector format is the i/p
+    consist of 5 activation function
+
+    Disadvantages :-
+        less efficient
+        short term memory only but for long time
+        very complex
+
+GATED RECURRENT UNIT (GRU) :- 
+    consist of two gates --> reset gate and update gate
+    consist of 3 activation function
+    uses hidden dstate as memory
+    no seperate cell state
+    combines memory and hidden state using fewer gates
+    
